@@ -1,13 +1,22 @@
 Welcome to the CookieRunTCG wiki!
 
-# 게임플로우
+# 게임
+
+## 플로우
 
 덱빌딩은 이미 되어있다고 가정
 
-1. 선공/후공 결정
+1. 선공/후공 결정 (일단 플레이어 선공)
 2. 본게임
 3. 승리화면
 4. 다시하기
+
+## 신 구성
+- Common
+- Game
+    - Manager클래스
+- BG
+- Play
 
 # 카드구성
 
@@ -28,7 +37,6 @@ Welcome to the CookieRunTCG wiki!
     - 속성
 
 # 에리어
-- 신
 - 배틀에리어
     - 최대 쿠키 2장
     - 쿠키 HP카드
