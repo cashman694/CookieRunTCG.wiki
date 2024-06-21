@@ -1,5 +1,4 @@
-쿠키런:브레이버스 플레이가이드북
-https://cookierunbraverse.com/docs/cookierun_braverse_play_guide.pdf
+[쿠키런:브레이버스 플레이가이드북](https://cookierunbraverse.com/docs/cookierun_braverse_play_guide.pdf)
 
 # 게임 구성요소
 
